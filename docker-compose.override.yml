@@ -1,0 +1,27 @@
+# Local-development tweaks, merged automatically by `docker compose up`.
+# - Installs any gems missing from the prebuilt image (e.g. the git-sourced
+#   jekyll-terser) before serving; installed gems are cached in a volume so
+#   this is only slow the first time.
+# - Keeps build output/caches in Docker volumes so root-owned files don't
+#   land in the repo.
+services:
+  jekyll:
+    # Bypasses bin/entry_point.sh: it deletes Gemfile.lock, which breaks git-sourced gems.
+    # Note: changes to _config.yml need `docker compose restart` to take effect.
+    command:
+      - bash
+      - -c
+      - >-
+        git config --global --add safe.directory '*' &&
+        bundle install &&
+        exec bundle exec jekyll serve --watch --port=8080 --host=0.0.0.0
+        --livereload --force_polling
+    volumes:
+      - bundle-cache:/usr/local/bundle
+      - site:/srv/jekyll/_site
+      - jekyll-cache:/srv/jekyll/.jekyll-cache
+
+volumes:
+  bundle-cache:
+  site:
+  jekyll-cache:

@@ -177,7 +177,12 @@
       {% include hook/bib.liquid %}
     {% endif %}
     {% assign entrytype_text = entrytype | strip_html | strip %}
-    {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
+    {% if entry.venue %}
+      {% comment %} custom: show "<venue> <year> (Oral) (<venue_note>)", e.g. "AIR 2025 (Oral)", "WACV 2024 (Early Acceptance)" {% endcomment %}
+      {% capture periodical %}<em>{{ entry.venue }}{{ entryyear }}</em>{% if entry.oral == 'true' %} <strong>(Oral)</strong>{% endif %}{% if entry.venue_note %} <strong>({{ entry.venue_note }})</strong>{% endif %}{% endcapture %}
+    {% else %}
+      {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
+    {% endif %}
     <div class="periodical">
       {{ periodical | strip }}
     </div>

@@ -20,15 +20,15 @@ Whenever I looked at a demo of a robot being trained in a simulator, I used to b
 
 And so, I began with the idea of using Gaussian Splatting as a way to capture simulated training environments for sim2real robotics. I began working immediately, and in my estimation at the time I got pretty far! I spun up a working pipeline that let me record a video on my phone, and have a trained splat and an invisible mesh (visible here) underneath it that let me render collisions as I see fit.
 
-{% include figure.liquid loading="eager" path="assets/img/phd-year-in-review/splat_mesh_comparison.png" title="splat vs mesh comparison" class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid loading="lazy" path="assets/img/phd-year-in-review/splat_mesh_comparison.png" title="splat vs mesh comparison" class="img-fluid rounded z-depth-1" %}
 
 I felt on top of the world, I no longer had to image what it would look like if a hundred untextured cubes quantum tunelled into my lab. 
 
-{% include figure.liquid loading="eager" path="assets/img/phd-year-in-review/cube_collision_demo.gif" title="cube collision demo" class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid loading="lazy" path="assets/img/phd-year-in-review/cube_collision_demo.webp" title="cube collision demo" class="img-fluid rounded z-depth-1" %}
 
 I kept on iterating, letting my pipeline segment my scenes into objects with language inputs, collected a library of segmented out objects, each with its own bespoke mesh. No longer restricted to cubes, I accurately visualize throwing around our labs Jackals without getting a stern email from my advisor!
 
-{% include figure.liquid loading="eager" path="assets/img/phd-year-in-review/jackal_splat_physics.gif" title="jackal physics splat demo" class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid loading="lazy" path="assets/img/phd-year-in-review/jackal_splat_physics.webp" title="jackal physics splat demo" class="img-fluid rounded z-depth-1" %}
 
 Until I started looking a little deeper for related work.
 

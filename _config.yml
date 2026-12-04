@@ -149,8 +149,6 @@ collections:
     defaults:
       layout: post
     output: true
-  projects:
-    output: true
 
 # -----------------------------------------------------------------------------
 # Jekyll settings
@@ -175,7 +173,8 @@ exclude:
   - bin/
   - CONTRIBUTING.md
   - CUSTOMIZE.md
-  - Dockerfile`
+  - Dockerfile
+  - docker-compose.override.yml
   - docker-compose.yml
   - docker-compose-slim.yml
   - FAQ.md
@@ -186,7 +185,6 @@ exclude:
   - lighthouse_results/
   - package.json
   - package-lock.json
-  - _pages/about_einstein.md
   - purgecss.config.js
   - README.md
   - readme_preview/
@@ -194,13 +192,6 @@ exclude:
   # remove the news related lines if you enable news functionality
   # - _news/
   # - _includes.news.liquid
-  # remove repository related pages
-  - _pages/repositories.md
-  - _includes/repository
-  # remove other pages
-  - _pages/teaching.md
-  - _pages/people.md
-  - _includes/dropdown.md
   # remove projects for now
   - _pages/projects.md
 keep_files:
@@ -326,12 +317,15 @@ filtered_bibtex_keywords:
     google_scholar_id,
     html,
     inspirehep_id,
+    oral,
     pdf,
     poster,
     preview,
     selected,
     slides,
     supp,
+    venue,
+    venue_note,
     video,
     website,
   ]
@@ -638,9 +632,9 @@ third_party_libraries:
 # Get external JSON data
 # -----------------------------------------------------------------------------
 
-jekyll_get_json:
-  - data: resume
-    json: assets/json/resume.json # it can also be an url
+# jekyll_get_json:
+#   - data: resume
+#     json: assets/json/resume.json # it can also be an url
 
 jsonresume:
   - basics

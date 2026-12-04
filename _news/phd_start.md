@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2024-08-15 10:00:00-0400
-inline: true
+date: 2025-08-15 10:00:00-0400
+inline: True
 related_posts: false
 ---
 
-Started my PhD journey at UVA under the guidance of [Dr. Rohan Chandra](https://cral-uva.github.io/people/rohan_chandra/index.html) at CRΔL!
+Started my PhD in Computer Science at the **University of Virginia**, advised by [Dr. Rohan Chandra](https://cral-uva.github.io/people/rohan_chandra/index.html).
