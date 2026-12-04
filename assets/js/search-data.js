@@ -23,6 +23,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
+        },{id: "nav-news",
+          title: "news",
+          description: "updates on research, papers, and everything in between.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/news/";
+          },
         },{id: "post-reflections-one-year-in",
         
           title: "Reflections one year in",
@@ -34,67 +41,31 @@ ninja.data = [{
             window.location.href = "/2026/08/22/phd-year-in-review.html";
           
         },
-      },{id: "news-our-paper-findernet-a-data-augmentation-free-canonicalization-aided-loop-detection-and-closure-was-presented-at-wacv",
+      },{id: "news-joined-the-robotics-research-center-at-iiit-h-as-an-undergraduate-researcher-advised-by-dr-madhava-krishna",
+          title: 'Joined the Robotics Research Center at IIIT-H as an undergraduate researcher, advised by...',
+          description: "",
+          section: "News",},{id: "news-our-paper-findernet-a-data-augmentation-free-canonicalization-aided-loop-detection-and-closure-was-presented-at-wacv",
           title: 'Our paper “FinderNet: A Data Augmentation Free Canonicalization aided Loop Detection and Closure”...',
           description: "",
-          section: "News",},{id: "news-successfully-defended-my-master-s-thesis-on-object-instance-re-identification-for-robot-localization-at-iiit-hyderabad",
-          title: 'Successfully defended my Master’s thesis on object instance re-identification for robot localization at...',
+          section: "News",},{id: "news-started-a-summer-internship-at-bosch-as-an-applied-computer-vision-intern-with-the-adas-viper-team-working-on-monocular-depth-estimation-with-unidepth",
+          title: 'Started a summer internship at Bosch as an Applied Computer Vision Intern with...',
           description: "",
-          section: "News",},{id: "news-started-my-phd-journey-at-uva-under-the-guidance-of-dr-rohan-chandra-at-crδl",
-          title: 'Started my PhD journey at UVA under the guidance of Dr. Rohan Chandra...',
+          section: "News",},{id: "news-our-paper-towards-global-localization-using-multi-modal-object-instance-re-identification-has-been-accepted-at-air25-for-an-oral-presentation-check-out-our-project-page",
+          title: 'Our paper “Towards Global Localization using Multi-Modal Object-Instance Re-Identification” has been accepted at...',
           description: "",
-          section: "News",},{id: "news-excited-to-announce-that-i-ve-started-my-phd-in-computer-science-at-the-university-of-virginia-i-ll-be-working-at-the-collaborative-robotics-and-autonomous-learning-crδl-lab-under-the-guidance-of-prof-rohan-chandra-my-research-will-focus-on-closing-the-sim-to-real-gap-using-3d-gaussian-based-digital-twins-with-emphasis-on-intelligent-dynamic-agents-physics-based-object-interactions-and-scalable-data-generation-for-robotics-applications-looking-forward-to-this-new-chapter-and-exciting-research-ahead",
-          title: 'Excited to announce that I’ve started my PhD in Computer Science at the...',
+          section: "News",},{id: "news-defended-my-master-s-thesis-on-object-instance-re-identification-for-robot-localization-at-iiit-hyderabad",
+          title: 'Defended my Master’s thesis on object instance re-identification for robot localization at IIIT-Hyderabad....',
           description: "",
-          section: "News",},{id: "news-excited-to-share-that-our-paper-towards-global-localization-using-multi-modal-object-instance-re-identification-has-been-accepted-at-acm-advances-in-robotics-2025-air25-for-an-oral-presentation-this-work-presents-a-novel-approach-to-robot-localization-using-multi-modal-object-instance-re-identification-we-demonstrate-how-recognizing-and-tracking-object-instances-across-different-modalities-can-enable-robust-global-localization-in-challenging-environments-check-out-our-project-page-for-more-details-videos-and-the-paper",
-          title: 'Excited to share that our paper “Towards Global Localization using Multi-Modal Object-Instance Re-Identification”...',
+          section: "News",},{id: "news-started-my-phd-in-computer-science-at-the-university-of-virginia-advised-by-dr-rohan-chandra",
+          title: 'Started my PhD in Computer Science at the University of Virginia, advised by...',
           description: "",
-          section: "News",},{id: "projects-project-1",
-          title: 'project 1',
-          description: "with background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/1_project.html";
-            },},{id: "projects-project-2",
-          title: 'project 2',
-          description: "a project with a background image and giscus comments",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/2_project.html";
-            },},{id: "projects-project-3-with-very-long-name",
-          title: 'project 3 with very long name',
-          description: "a project that redirects to another website",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/3_project.html";
-            },},{id: "projects-project-4",
-          title: 'project 4',
-          description: "another without an image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/4_project.html";
-            },},{id: "projects-project-5",
-          title: 'project 5',
-          description: "a project with a background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/5_project.html";
-            },},{id: "projects-project-6",
-          title: 'project 6',
-          description: "a project with no image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/6_project.html";
-            },},{id: "projects-project-7",
-          title: 'project 7',
-          description: "with background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/7_project.html";
-            },},{id: "projects-project-8",
-          title: 'project 8',
-          description: "an other project with a background image and giscus comments",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/8_project.html";
-            },},{id: "projects-project-9",
-          title: 'project 9',
-          description: "another project with an image 🎉",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/9_project.html";
-            },},{
+          section: "News",},{id: "news-interned-at-skydio-on-the-autonomy-team-working-on-scene-representation-and-detecting-thin-objects-with-occupancy-maps-generated-from-gaussian-splats",
+          title: 'Interned at Skydio on the Autonomy team, working on scene representation and detecting...',
+          description: "",
+          section: "News",},{id: "news-released-our-preprint-splatslopes-a-real2sim2real-rgb-d-test-time-training-framework-for-humanoid-locomotion-on-challenging-terrain-here-are-our-paper-and-project-page",
+          title: 'Released our preprint: “SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion...',
+          description: "",
+          section: "News",},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
@@ -114,6 +85,13 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://scholar.google.com/citations?user=fiFj4AwAAAAJ", "_blank");
+        },
+      },{
+        id: 'social-x',
+        title: 'X',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://twitter.com/Aneesh_Chavan", "_blank");
         },
       },{
       id: 'light-theme',
